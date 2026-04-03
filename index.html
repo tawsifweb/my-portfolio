@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tahmid Tawsif - Premium Web Developer & Graphic Designer Portfolio">
+    <meta name="keywords" content="Web Developer, Graphic Designer, Portfolio">
+    <title>Tahmid Tawsif | Web Developer & Graphic Designer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="spinner"></div>
+            <p>Loading your experience...</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <canvas id="cursorCanvas" class="cursor-canvas"></canvas>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <div class="logo">
+                <img src="tt_logo.png" alt="Tahmid Tawsif Logo" class="logo-image">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+                <li><a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <div class="gradient-blob blob-1"></div>
+                <div class="gradient-blob blob-2"></div>
+                <div class="gradient-blob blob-3"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span>Hi, I'm</span>
+                        <span class="highlight">Tahmid Tawsif</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        <span class="typing-cursor"></span>
+                        <span id="typingText"></span>
+                    </p>
+                    <p class="hero-description">I craft beautiful, interactive digital experiences that merge creativity with cutting-edge technology. Let's build something extraordinary together.</p>
+                    <div class="hero-cta">
+                        <a href="#portfolio" class="btn btn-primary">Explore My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <img src="img.jpg" alt="Tahmid Tawsif - Web Developer & Graphic Designer">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">I'm a passionate web developer and graphic designer from Bangladesh with 3+ years of professional experience creating stunning digital solutions.</p>
+                        <p>My expertise spans modern web technologies, UI/UX design, and digital branding. I specialize in building responsive websites, interactive applications, and comprehensive design systems that elevate brands and engage users.</p>
+                        <div class="about-stats">
+                            <div class="stat-card">
+                                <h3 class="stat-number" data-target="50">0</h3>
+                                <p>Projects Completed</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3 class="stat-number" data-target="30">0</h3>
+                                <p>Happy Clients</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3 class="stat-number" data-target="3">0</h3>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-container">
+                        <h3>Skills & Expertise</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>HTML & CSS</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="--progress: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>JavaScript</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="--progress: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>React & Vue</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="--progress: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>UI/UX Design</span>
+                                    <span class="skill-percent">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="--progress: 92%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Figma & Adobe XD</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="--progress: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span>Node.js & APIs</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="--progress: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Services</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Web Development</h3>
+                        <p>Building responsive, high-performance websites and web applications using modern technologies and best practices.</p>
+                        <ul class="service-features">
+                            <li>Responsive Design</li>
+                            <li>Frontend Development</li>
+                            <li>Backend Integration</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Creating beautiful and intuitive user interfaces with focus on user experience and modern design trends.</p>
+                        <ul class="service-features">
+                            <li>User Research</li>
+                            <li>Wireframing</li>
+                            <li>Prototyping</li>
+                            <li>Design Systems</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎯</div>
+                        <h3>Branding</h3>
+                        <p>Developing comprehensive brand identity including logos, color schemes, and brand guidelines.</p>
+                        <ul class="service-features">
+                            <li>Logo Design</li>
+                            <li>Brand Strategy</li>
+                            <li>Visual Identity</li>
+                            <li>Brand Guidelines</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">⚡</div>
+                        <h3>Performance</h3>
+                        <p>Optimizing websites for speed, SEO, and accessibility to ensure best user experience.</p>
+                        <ul class="service-features">
+                            <li>Speed Optimization</li>
+                            <li>SEO Enhancement</li>
+                            <li>Accessibility (A11y)</li>
+                            <li>Core Web Vitals</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🚀</div>
+                        <h3>Web Solutions</h3>
+                        <p>End-to-end web solutions from concept to deployment, including consulting and ongoing support.</p>
+                        <ul class="service-features">
+                            <li>Web Consulting</li>
+                            <li>Full Stack Development</li>
+                            <li>E-Commerce Setup</li>
+                            <li>Maintenance Support</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">👥</div>
+                        <h3>Motion Graphics</h3>
+                        <p>Creating stunning visual content including animations, illustrations, and interactive elements.</p>
+                        <ul class="service-features">
+                            <li>Social Media Design</li>
+                            <li>Animations</li>
+                            <li>Illustrations</li>
+                            <li>Interactive Elements</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card" data-category="web">
+                        <div class="card-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>E-Commerce Platform</h3>
+                            <p>React, Node.js, MongoDB</p>
+                            <a href="#" class="btn btn-small">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card" data-category="web">
+                        <div class="card-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>SaaS Dashboard</h3>
+                            <p>Vue.js, Chart.js, Firebase</p>
+                            <a href="#" class="btn btn-small">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card" data-category="design">
+                        <div class="card-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Digital Agency Branding</h3>
+                            <p>Figma, Branding, Web Design</p>
+                            <a href="#" class="btn btn-small">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card" data-category="design">
+                        <div class="card-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Mobile App Design</h3>
+                            <p>Adobe XD, UI Design, Prototype</p>
+                            <a href="#" class="btn btn-small">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card" data-category="web">
+                        <div class="card-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>CMS Platform</h3>
+                            <p>Next.js, Prisma, PostgreSQL</p>
+                            <a href="#" class="btn btn-small">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card" data-category="web">
+                        <div class="card-image">
+                            <div class="image-placeholder"></div>
+                        </div>
+                        <div class="card-overlay">
+                            <h3>Creative Portfolio</h3>
+                            <p>HTML/CSS, JavaScript, Animation</p>
+                            <a href="#" class="btn btn-small">View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <h3>Email</h3>
+                            <a href="mailto:tahmidtawsif2006@gmail.com">tahmidtawsif2006@gmail.com</a>
+                        </div>
+                        <div class="info-item">
+                            <h3>Phone</h3>
+                            <a href="tel:+8801533023180">+880 1533 023180</a>
+                        </div>
+                        <div class="info-item">
+                            <h3>Social Links</h3>
+                            <div class="social-links">
+                                <a href="https://www.instagram.com/thamidtawsif/" target="_blank" class="social-link">Instagram</a>
+                                <a href="https://www.linkedin.com/in/tahmid-tawsif-8b1071391/" target="_blank" class="social-link">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                            <span class="form-line"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <span>↑</span>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Tahmid Tawsif. All rights reserved.</p>
+            <p>Designed & Developed with <span class="heart">❤</span> by Tahmid</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
